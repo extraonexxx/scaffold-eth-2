@@ -64,6 +64,12 @@ yarn start
 
 Visit your app on: `http://localhost:3000`. You can interact with your smart contract using the `Debug Contracts` page. You can tweak the app config in `packages/nextjs/scaffold.config.ts`.
 
+**Checking a deployment on Ethereum Sepolia**
+
+The contract deployed above lives on your local chain. Its address can also exist on another network with different code. If you later deploy to Sepolia, check that `targetNetworks` in the generated app's `packages/nextjs/scaffold.config.ts` includes Sepolia and select it in Debug Contracts.
+
+Choose an Ethereum Sepolia explorer from [Chain.Love](https://eth.chain.love/toolbox/explorers) and look up the Sepolia deployment transaction. Compare the contract address in the receipt with the one shown in Debug Contracts. A local `yarn deploy` transaction will only appear on your local network.
+
 **What's next**:
 
 Visit the [What's next section of our docs](https://docs.scaffoldeth.io/quick-start/environment#whats-next) to learn how to:
